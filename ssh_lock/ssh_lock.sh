@@ -3,9 +3,6 @@
 # refuses every other new login (password included) with a banner. The lock lives
 # under /run, so a reboot clears it, and it releases itself at its expiry.
 #
-# Generic version of polaris_automated_testing/scripts/rig_lock.sh plus the
-# lease/renew loop of amon-gui-testing-framework/ssh_hold.py. See ssh_lock.md.
-#
 # On the target PC:
 #   sudo ./ssh_lock.sh install [user]     one-time setup (drop-in, tmpfiles, sudoers)
 #   sudo ./ssh_lock.sh uninstall          remove it all

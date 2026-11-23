@@ -2,8 +2,7 @@
 
 `ssh_lock.sh` puts a PC into "SSH lock": sshd refuses every **new** login
 (passwords included) except the keys you allow, and shows a banner with the
-reason and expiry. Generic version of
-`polaris_automated_testing/scripts/rig_lock.sh` + `amon-gui-testing-framework/ssh_hold.py`.
+reason and expiry.
 
 - Sessions already open stay open. The local console is never locked.
 - The lock lives in `/run/ssh-lock/` → a reboot clears it.
